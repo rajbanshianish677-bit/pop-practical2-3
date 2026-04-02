@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Event-Driven Counter</title>
+</head>
+<body>
+
+    <h2>Counter: <span id="number">0</span></h2>
+    
+    <button onclick="changeValue(1)">+</button>
+    <button onclick="changeValue(-1)">-</button>
+
+    <script>
+        let count = 0;
+        const display = document.getElementById('number');
+
+        function changeValue(step) {
+            count += step;
+            display.innerText = count;
+        }
+    </script>
+
+</body>
+</html>
